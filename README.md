@@ -11,8 +11,8 @@ No account, no subscription, and nothing leaves the machine unless you turn on w
   <img src="download-button.svg" alt="Download Local AI" width="286" height="56" />
 </a>
 
-**Windows · macOS · Linux.** One link for all three — the page works out which
-system you are on and hands you the right installer.
+**Windows download available.** macOS and Linux packages are not included in the
+current release.
 
 Would rather pick yourself? [Every download is here.](https://github.com/localDev-tech/Local-AI-Releases/releases/latest)
 
@@ -54,10 +54,6 @@ this for you. If you are choosing by hand:
 | --- | --- | --- |
 | **Windows** | `Local-AI-Setup-*.exe` | Installs per-user, no admin needed. **Updates itself.** |
 | Windows | `Local-AI-*-portable.exe` | Runs from anywhere, installs nothing. |
-| **macOS** (M1 and newer) | `Local-AI-*-arm64.dmg` | |
-| **macOS** (Intel) | `Local-AI-*-x64.dmg` | |
-| **Linux** (any) | `Local-AI-*.AppImage` | `chmod +x` it first. **Updates itself.** |
-| Linux (Debian/Ubuntu) | `local-ai-chat_*_amd64.deb` | Updated by your package manager. |
 
 The `.zip` and `.yml` files in each release are for the updater. You do not need
 to download them.
